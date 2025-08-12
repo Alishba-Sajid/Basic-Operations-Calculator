@@ -1,0 +1,120 @@
+body {
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.calc-title {
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.calculator {
+  background: linear-gradient(#dcdcdc, #a9a9a9);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+#display {
+  width: 250px;
+  height: 50px;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  text-align: right;
+  padding: 10px;
+  border: inset 2px #ccc;
+  background: #eee;
+  border-radius: 4px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  grid-gap: 10px;
+}
+
+button {
+  font-size: 1.2em;
+  height: 50px;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 0 4px #999;
+  cursor: pointer;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px #666;
+}
+
+button[data-num] {
+  background: #f2f2f2;
+}
+
+button.op {
+  background: #333;
+  color: white;
+}
+
+.clear {
+  background: red;
+  color: white;
+}
+
+#equals {
+  background: #333;
+  color: white;
+}
+
+/* 📱 Mobile Responsive Styling */
+@media (max-width: 480px) {
+  .calculator {
+    padding: 15px;
+  }
+
+  #display {
+    width: 200px;
+    height: 45px;
+    font-size: 1.3em;
+  }
+
+  .buttons {
+    grid-template-columns: repeat(4, 50px);
+    grid-gap: 8px;
+  }
+
+  button {
+    font-size: 1em;
+    height: 45px;
+  }
+
+  .calc-title {
+    font-size: 1.3em;
+  }
+}
+
+@media (max-width: 350px) {
+  #display {
+    width: 180px;
+    font-size: 1.2em;
+  }
+
+  .buttons {
+    grid-template-columns: repeat(4, 45px);
+    grid-gap: 6px;
+  }
+
+  button {
+    height: 40px;
+    font-size: 0.95em;
+  }
+}
